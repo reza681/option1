@@ -1,12 +1,178 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-28T08:44:08.953Z",
+  "updatedAt": "2026-11-28T10:35:10.505Z",
   "updatedBy": "reza681",
-  "count": 0,
+  "count": 15,
   "closedCount": 1,
   "data": {
-    "positions": [],
+    "positions": [
+      {
+        "id": "rp_1795860244631_nrb9ug",
+        "type": "underlying",
+        "sym": "اهرم",
+        "direction": "buy",
+        "qty": 1400000,
+        "avgPremium": 72481,
+        "assigned": true,
+        "investmentDate": "1405/08/04",
+        "strategyName": "اهرم 1"
+      },
+      {
+        "id": "rp_1795860360006_g4a7iw",
+        "type": "option",
+        "sym": "ضهرم9027",
+        "direction": "sell",
+        "qty": 280000,
+        "avgPremium": 16656,
+        "assigned": true,
+        "investmentDate": "1405/08/04",
+        "strategyName": "اهرم 1"
+      },
+      {
+        "id": "rp_1795860410661_u9jf0a",
+        "type": "option",
+        "sym": "ضهرم9028",
+        "direction": "sell",
+        "qty": 350000,
+        "avgPremium": 13051,
+        "assigned": true,
+        "investmentDate": "1405/08/04",
+        "strategyName": "اهرم 1"
+      },
+      {
+        "id": "rp_1795860441356_x7spd7",
+        "type": "option",
+        "sym": "ضهرم9029",
+        "direction": "sell",
+        "qty": 550000,
+        "avgPremium": 11635,
+        "assigned": true,
+        "investmentDate": "1405/08/04",
+        "strategyName": "اهرم 1"
+      },
+      {
+        "id": "rp_1795860475451_2bfv5q",
+        "type": "option",
+        "sym": "ضهرم9030",
+        "direction": "sell",
+        "qty": 220000,
+        "avgPremium": 7984,
+        "assigned": true,
+        "investmentDate": "1405/08/04",
+        "strategyName": "اهرم 1"
+      },
+      {
+        "id": "rp_1795860834821_c4lx3x",
+        "type": "underlying",
+        "sym": "خودرو",
+        "direction": "buy",
+        "qty": 158818,
+        "avgPremium": 653,
+        "assigned": true,
+        "investmentDate": "1405/08/12",
+        "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1795860883829_41e9w7",
+        "type": "option",
+        "sym": "ضخود1319",
+        "direction": "sell",
+        "qty": 64064,
+        "avgPremium": 62,
+        "assigned": true,
+        "investmentDate": "1405/08/12",
+        "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1795860916124_8sssnz",
+        "type": "option",
+        "sym": "ضخود1320",
+        "direction": "sell",
+        "qty": 43336,
+        "avgPremium": 44,
+        "assigned": true,
+        "investmentDate": "1405/08/12",
+        "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1795860943348_tt7n2r",
+        "type": "option",
+        "sym": "ضخود1321",
+        "direction": "sell",
+        "qty": 14170,
+        "avgPremium": 30,
+        "assigned": true,
+        "investmentDate": "1405/08/12",
+        "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1795860967780_lgvb2w",
+        "type": "option",
+        "sym": "ضخود1322",
+        "direction": "sell",
+        "qty": 37248,
+        "avgPremium": 17,
+        "assigned": true,
+        "investmentDate": "1405/08/12",
+        "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1795861797226_6e237p",
+        "type": "underlying",
+        "sym": "اهرم",
+        "direction": "buy",
+        "qty": 1200000,
+        "avgPremium": 93400,
+        "assigned": true,
+        "investmentDate": "1405/08/26",
+        "strategyName": "اهرم 2"
+      },
+      {
+        "id": "rp_1795861890249_ujtds8",
+        "type": "option",
+        "sym": "ضهرم9029",
+        "direction": "sell",
+        "qty": 180000,
+        "avgPremium": 8128,
+        "assigned": true,
+        "investmentDate": "1405/08/26",
+        "strategyName": "اهرم 2"
+      },
+      {
+        "id": "rp_1795861948961_bmcdbl",
+        "type": "option",
+        "sym": "ضهرم9030",
+        "direction": "sell",
+        "qty": 300000,
+        "avgPremium": 17312,
+        "assigned": true,
+        "investmentDate": "1405/08/26",
+        "strategyName": "اهرم 2"
+      },
+      {
+        "id": "rp_1795861981449_6n5shh",
+        "type": "option",
+        "sym": "ضهرم9031",
+        "direction": "sell",
+        "qty": 358000,
+        "avgPremium": 12112,
+        "assigned": true,
+        "investmentDate": "1405/08/26",
+        "strategyName": "اهرم 2"
+      },
+      {
+        "id": "rp_1795862012505_5dew2b",
+        "type": "option",
+        "sym": "ضهرم9032",
+        "direction": "sell",
+        "qty": 362000,
+        "avgPremium": 8128,
+        "assigned": true,
+        "investmentDate": "1405/08/26",
+        "strategyName": "اهرم 2"
+      }
+    ],
     "closedStrategies": [
       {
         "name": "خودرو 1",
