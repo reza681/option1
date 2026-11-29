@@ -1,7 +1,7 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-29T06:21:52.329Z",
+  "updatedAt": "2026-11-29T06:21:58.166Z",
   "updatedBy": "reza681",
   "count": 15,
   "closedCount": 1,
@@ -78,7 +78,7 @@
         "type": "option",
         "sym": "ضخود1319",
         "direction": "sell",
-        "qty": 64064,
+        "qty": 64064000,
         "avgPremium": 62,
         "assigned": true,
         "investmentDate": "1405/08/12",
