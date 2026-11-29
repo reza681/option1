@@ -1,7 +1,7 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-28T10:35:17.611Z",
+  "updatedAt": "2026-11-29T06:21:52.329Z",
   "updatedBy": "reza681",
   "count": 15,
   "closedCount": 1,
@@ -67,7 +67,7 @@
         "type": "underlying",
         "sym": "خودرو",
         "direction": "buy",
-        "qty": 158818,
+        "qty": 158818000,
         "avgPremium": 653,
         "assigned": true,
         "investmentDate": "1405/08/12",
