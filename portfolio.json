@@ -1,0 +1,23 @@
+{
+  "app": "portfolio-pie",
+  "cloud": 1,
+  "updatedAt": "2026-11-30T06:16:49.000Z",
+  "updatedBy": "seed-test",
+  "count": 2,
+  "data": {
+    "assets": [
+      {
+        "type": "سهام",
+        "name": "وبملت",
+        "qty": 1000,
+        "price": 2000
+      },
+      {
+        "type": "طلا",
+        "name": "عیار",
+        "qty": 5,
+        "price": 700000
+      }
+    ]
+  }
+}
