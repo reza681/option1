@@ -1,7 +1,7 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-30T07:41:55.378Z",
+  "updatedAt": "2026-11-30T07:42:20.371Z",
   "updatedBy": "reza681",
   "count": 17,
   "closedCount": 2,
@@ -186,7 +186,7 @@
       {
         "id": "rp_1796024511371_uckte9",
         "type": "option",
-        "sym": "طهرم1043",
+        "sym": "ضهرم1143",
         "direction": "sell",
         "qty": 70000,
         "avgPremium": 10739,
