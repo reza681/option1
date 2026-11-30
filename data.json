@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-30T07:41:24.770Z",
+  "updatedAt": "2026-11-30T07:41:55.378Z",
   "updatedBy": "reza681",
-  "count": 16,
+  "count": 17,
   "closedCount": 2,
   "data": {
     "positions": [
@@ -179,6 +179,17 @@
         "direction": "sell",
         "qty": 210000,
         "avgPremium": 14923,
+        "assigned": true,
+        "investmentDate": "1405/09/08",
+        "strategyName": "اهرم 3"
+      },
+      {
+        "id": "rp_1796024511371_uckte9",
+        "type": "option",
+        "sym": "طهرم1043",
+        "direction": "sell",
+        "qty": 70000,
+        "avgPremium": 10739,
         "assigned": true,
         "investmentDate": "1405/09/08",
         "strategyName": "اهرم 3"
