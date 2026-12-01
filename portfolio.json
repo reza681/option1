@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-01T08:03:41.941Z",
+  "updatedAt": "2026-12-01T08:31:28.428Z",
   "updatedBy": "reza681",
   "count": 27,
   "data": {
@@ -16,7 +16,7 @@
         "type": "سهام",
         "name": "سقاین",
         "qty": 1418107,
-        "price": 35400
+        "price": 35500
       },
       {
         "type": "نقره",
@@ -28,13 +28,13 @@
         "type": "اختیار",
         "name": "خودرو",
         "qty": 160158752,
-        "price": 816
+        "price": 824
       },
       {
         "type": "اختیار",
         "name": "اهرم",
         "qty": 3600000,
-        "price": 103499
+        "price": 104186
       },
       {
         "type": "نقره",
@@ -87,7 +87,7 @@
         "type": "اختیار",
         "name": "ضهرم1038",
         "qty": 210000,
-        "price": 35000,
+        "price": 35500,
         "sign": -1
       },
       {
@@ -101,7 +101,7 @@
         "type": "اختیار",
         "name": "ضهرم1039",
         "qty": 350000,
-        "price": 31130,
+        "price": 30800,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -109,7 +109,7 @@
         "type": "اختیار",
         "name": "ضهرم1040",
         "qty": 420000,
-        "price": 24370,
+        "price": 24387,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -117,7 +117,7 @@
         "type": "اختیار",
         "name": "ضهرم1041",
         "qty": 140000,
-        "price": 18301,
+        "price": 18000,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -125,7 +125,7 @@
         "type": "اختیار",
         "name": "ضهرم1042",
         "qty": 210000,
-        "price": 13000,
+        "price": 12930,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -133,7 +133,7 @@
         "type": "اختیار",
         "name": "ضهرم1043",
         "qty": 70000,
-        "price": 8850,
+        "price": 8840,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -141,7 +141,7 @@
         "type": "اختیار",
         "name": "ضهرم9031",
         "qty": 358000,
-        "price": 17699,
+        "price": 17310,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -149,7 +149,7 @@
         "type": "اختیار",
         "name": "ضهرم9032",
         "qty": 362000,
-        "price": 10648,
+        "price": 9900,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -157,7 +157,7 @@
         "type": "اختیار",
         "name": "ضخود1322",
         "qty": 37248000,
-        "price": 74,
+        "price": 69,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -181,7 +181,7 @@
         "type": "اختیار",
         "name": "ضخود1321",
         "qty": 14170000,
-        "price": 103,
+        "price": 102,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -189,7 +189,7 @@
         "type": "اختیار",
         "name": "ضهرم9030",
         "qty": 300000,
-        "price": 26552,
+        "price": 26000,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -197,7 +197,7 @@
         "type": "اختیار",
         "name": "ضهرم9029",
         "qty": 180000,
-        "price": 32000,
+        "price": 31696,
         "sign": -1,
         "lastError": "Failed to fetch"
       }
