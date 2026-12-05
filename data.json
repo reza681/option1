@@ -1,7 +1,7 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T05:46:58.163Z",
+  "updatedAt": "2026-12-05T05:55:30.773Z",
   "updatedBy": "reza681",
   "count": 23,
   "closedCount": 2,
@@ -222,7 +222,7 @@
         "sym": "ضهرم1040",
         "direction": "sell",
         "qty": 300000,
-        "avgPremium": 29100,
+        "avgPremium": 29470,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
@@ -233,7 +233,7 @@
         "sym": "ضهرم1041",
         "direction": "sell",
         "qty": 100000,
-        "avgPremium": 22250,
+        "avgPremium": 22988,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
@@ -244,7 +244,7 @@
         "sym": "ضهرم1042",
         "direction": "sell",
         "qty": 150000,
-        "avgPremium": 15981,
+        "avgPremium": 16986,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
@@ -255,7 +255,7 @@
         "sym": "ضهرم1043",
         "direction": "sell",
         "qty": 50000,
-        "avgPremium": 11051,
+        "avgPremium": 11090,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
