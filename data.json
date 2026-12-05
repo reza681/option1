@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T10:28:29.412Z",
+  "updatedAt": "2026-12-05T10:38:05.267Z",
   "updatedBy": "reza681",
-  "count": 18,
+  "count": 19,
   "closedCount": 3,
   "data": {
     "positions": [
@@ -204,6 +204,17 @@
         "assigned": true,
         "investmentDate": "1405/08/12",
         "strategyName": "خودرو 2"
+      },
+      {
+        "id": "rp_1796467081263_5zkojp",
+        "type": "underlying",
+        "sym": "اهرم",
+        "direction": "buy",
+        "qty": 1200000,
+        "avgPremium": 110288,
+        "assigned": true,
+        "investmentDate": "1405/09/14",
+        "strategyName": "اهرم 5"
       }
     ],
     "closedStrategies": [
