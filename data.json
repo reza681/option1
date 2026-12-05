@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T10:40:09.516Z",
+  "updatedAt": "2026-12-05T10:48:54.541Z",
   "updatedBy": "reza681",
-  "count": 22,
+  "count": 23,
   "closedCount": 3,
   "data": {
     "positions": [
@@ -245,6 +245,17 @@
         "direction": "sell",
         "qty": 360000,
         "avgPremium": 21982,
+        "assigned": true,
+        "investmentDate": "1405/09/14",
+        "strategyName": "اهرم 5"
+      },
+      {
+        "id": "rp_1796467240207_1ss1rt",
+        "type": "option",
+        "sym": "ضهرم1042",
+        "direction": "sell",
+        "qty": 180000,
+        "avgPremium": 15474,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 5"
