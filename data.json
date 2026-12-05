@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-11-30T07:59:45.591Z",
+  "updatedAt": "2026-12-05T05:42:20.552Z",
   "updatedBy": "reza681",
-  "count": 17,
+  "count": 18,
   "closedCount": 2,
   "data": {
     "positions": [
@@ -193,6 +193,17 @@
         "assigned": true,
         "investmentDate": "1405/09/08",
         "strategyName": "اهرم 3"
+      },
+      {
+        "id": "rp_1796449314557_l6azph",
+        "type": "underlying",
+        "sym": "اهرم",
+        "direction": "buy",
+        "qty": 1000000,
+        "avgPremium": 105577,
+        "assigned": true,
+        "investmentDate": "1405/09/14",
+        "strategyName": "اهرم 4"
       }
     ],
     "closedStrategies": [
