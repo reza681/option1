@@ -1,23 +1,12 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T07:52:40.092Z",
+  "updatedAt": "2026-12-05T08:02:32.955Z",
   "updatedBy": "reza681",
-  "count": 25,
+  "count": 22,
   "closedCount": 2,
   "data": {
     "positions": [
-      {
-        "id": "rp_1795860834821_c4lx3x",
-        "type": "underlying",
-        "sym": "خودرو",
-        "direction": "buy",
-        "qty": 158818000,
-        "avgPremium": 653,
-        "assigned": true,
-        "investmentDate": "1405/08/12",
-        "strategyName": "خودرو 2"
-      },
       {
         "id": "rp_1795860883829_41e9w7",
         "type": "option",
@@ -259,28 +248,6 @@
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
-      },
-      {
-        "id": "rp_1796457090610_m46bst",
-        "type": "underlying",
-        "sym": "خودرو",
-        "direction": "buy",
-        "qty": 160158752,
-        "avgPremium": 871,
-        "assigned": true,
-        "investmentDate": "1405/09/14",
-        "strategyName": "خودرو 3"
-      },
-      {
-        "id": "rp_1796457156089_2jod7n",
-        "type": "option",
-        "sym": "ضخود1166",
-        "direction": "sell",
-        "qty": 32031750,
-        "avgPremium": 250,
-        "assigned": true,
-        "investmentDate": "1405/09/14",
-        "strategyName": "خودرو 3"
       }
     ],
     "closedStrategies": [
