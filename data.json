@@ -1,10 +1,10 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T08:08:12.045Z",
+  "updatedAt": "2026-12-05T10:28:29.412Z",
   "updatedBy": "reza681",
-  "count": 23,
-  "closedCount": 2,
+  "count": 18,
+  "closedCount": 3,
   "data": {
     "positions": [
       {
@@ -50,61 +50,6 @@
         "assigned": true,
         "investmentDate": "1405/08/12",
         "strategyName": "خودرو 2"
-      },
-      {
-        "id": "rp_1795861797226_6e237p",
-        "type": "underlying",
-        "sym": "اهرم",
-        "direction": "buy",
-        "qty": 1200000,
-        "avgPremium": 93400,
-        "assigned": true,
-        "investmentDate": "1405/08/26",
-        "strategyName": "اهرم 2"
-      },
-      {
-        "id": "rp_1795861890249_ujtds8",
-        "type": "option",
-        "sym": "ضهرم9029",
-        "direction": "sell",
-        "qty": 180000,
-        "avgPremium": 8128,
-        "assigned": true,
-        "investmentDate": "1405/08/26",
-        "strategyName": "اهرم 2"
-      },
-      {
-        "id": "rp_1795861948961_bmcdbl",
-        "type": "option",
-        "sym": "ضهرم9030",
-        "direction": "sell",
-        "qty": 300000,
-        "avgPremium": 17312,
-        "assigned": true,
-        "investmentDate": "1405/08/26",
-        "strategyName": "اهرم 2"
-      },
-      {
-        "id": "rp_1795861981449_6n5shh",
-        "type": "option",
-        "sym": "ضهرم9031",
-        "direction": "sell",
-        "qty": 358000,
-        "avgPremium": 12112,
-        "assigned": true,
-        "investmentDate": "1405/08/26",
-        "strategyName": "اهرم 2"
-      },
-      {
-        "id": "rp_1795862012505_5dew2b",
-        "type": "option",
-        "sym": "ضهرم9032",
-        "direction": "sell",
-        "qty": 362000,
-        "avgPremium": 8128,
-        "assigned": true,
-        "investmentDate": "1405/08/26",
-        "strategyName": "اهرم 2"
       },
       {
         "id": "rp_1796024339638_6h4mqi",
@@ -403,6 +348,78 @@
             "investmentDate": "1405/08/04",
             "strategyName": "اهرم 1",
             "exitPrice": 30217
+          }
+        ]
+      },
+      {
+        "name": "اهرم 2",
+        "closedAt": "2026-12-05T10:28:25.402Z",
+        "closeDate": "1405/09/14",
+        "from": "1405/08/26",
+        "to": "1405/09/25",
+        "capital": null,
+        "rateMode": "compound",
+        "fees": 0,
+        "legs": [
+          {
+            "id": "rp_1795861797226_6e237p",
+            "type": "underlying",
+            "sym": "اهرم",
+            "direction": "buy",
+            "qty": 1200000,
+            "avgPremium": 93400,
+            "assigned": true,
+            "investmentDate": "1405/08/26",
+            "strategyName": "اهرم 2",
+            "exitPrice": 110288
+          },
+          {
+            "id": "rp_1795861890249_ujtds8",
+            "type": "option",
+            "sym": "ضهرم9029",
+            "direction": "sell",
+            "qty": 180000,
+            "avgPremium": 8128,
+            "assigned": true,
+            "investmentDate": "1405/08/26",
+            "strategyName": "اهرم 2",
+            "exitPrice": 37939
+          },
+          {
+            "id": "rp_1795861948961_bmcdbl",
+            "type": "option",
+            "sym": "ضهرم9030",
+            "direction": "sell",
+            "qty": 300000,
+            "avgPremium": 17312,
+            "assigned": true,
+            "investmentDate": "1405/08/26",
+            "strategyName": "اهرم 2",
+            "exitPrice": 32180
+          },
+          {
+            "id": "rp_1795861981449_6n5shh",
+            "type": "option",
+            "sym": "ضهرم9031",
+            "direction": "sell",
+            "qty": 358000,
+            "avgPremium": 12112,
+            "assigned": true,
+            "investmentDate": "1405/08/26",
+            "strategyName": "اهرم 2",
+            "exitPrice": 22820
+          },
+          {
+            "id": "rp_1795862012505_5dew2b",
+            "type": "option",
+            "sym": "ضهرم9032",
+            "direction": "sell",
+            "qty": 362000,
+            "avgPremium": 8128,
+            "assigned": true,
+            "investmentDate": "1405/08/26",
+            "strategyName": "اهرم 2",
+            "exitPrice": 14463
           }
         ]
       }
