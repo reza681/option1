@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-05T10:07:56.262Z",
+  "updatedAt": "2026-12-05T10:08:26.477Z",
   "updatedBy": "reza681",
   "count": 27,
   "data": {
@@ -10,7 +10,7 @@
         "type": "طلا",
         "name": "طلا",
         "qty": 136980,
-        "price": 182940
+        "price": 182941
       },
       {
         "type": "سهام",
@@ -22,7 +22,7 @@
         "type": "نقره",
         "name": "نقران",
         "qty": 6067476,
-        "price": 10976
+        "price": 10979
       },
       {
         "type": "اختیار",
@@ -40,7 +40,7 @@
         "type": "نقره",
         "name": "سیمین",
         "qty": 12300000,
-        "price": 11447
+        "price": 11448
       },
       {
         "type": "درآمدثابت",
@@ -94,7 +94,7 @@
         "type": "طلا",
         "name": "عیار",
         "qty": 361048,
-        "price": 709920,
+        "price": 709987,
         "lastError": "Failed to fetch"
       },
       {
@@ -107,10 +107,9 @@
       {
         "type": "اختیار",
         "name": "ضهرم1040",
-        "qty": 420000,
+        "qty": 1080000,
         "price": 28000,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "sign": -1
       },
       {
         "type": "اختیار",
