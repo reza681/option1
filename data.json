@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-05T05:44:27.789Z",
+  "updatedAt": "2026-12-05T05:44:44.295Z",
   "updatedBy": "reza681",
-  "count": 22,
+  "count": 23,
   "closedCount": 2,
   "data": {
     "positions": [
@@ -245,6 +245,17 @@
         "direction": "sell",
         "qty": 150000,
         "avgPremium": 15981,
+        "assigned": true,
+        "investmentDate": "1405/09/14",
+        "strategyName": "اهرم 4"
+      },
+      {
+        "id": "rp_1796449480290_yl442h",
+        "type": "option",
+        "sym": "ضهرم1043",
+        "direction": "sell",
+        "qty": 50000,
+        "avgPremium": 11051,
         "assigned": true,
         "investmentDate": "1405/09/14",
         "strategyName": "اهرم 4"
