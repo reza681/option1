@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-05T10:10:55.488Z",
+  "updatedAt": "2026-12-05T10:11:53.129Z",
   "updatedBy": "reza681",
   "count": 23,
   "data": {
@@ -10,7 +10,7 @@
         "type": "طلا",
         "name": "طلا",
         "qty": 136980,
-        "price": 182944
+        "price": 182943
       },
       {
         "type": "سهام",
@@ -46,7 +46,7 @@
         "type": "درآمدثابت",
         "name": "کیان",
         "qty": 3270330,
-        "price": 119773
+        "price": 119774
       },
       {
         "type": "سهام",
@@ -94,7 +94,7 @@
         "type": "طلا",
         "name": "عیار",
         "qty": 361048,
-        "price": 709600,
+        "price": 709650,
         "lastError": "Failed to fetch"
       },
       {
