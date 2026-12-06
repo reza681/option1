@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-06T05:33:18.329Z",
+  "updatedAt": "2026-12-06T05:33:40.580Z",
   "updatedBy": "reza681",
   "count": 23,
   "data": {
@@ -34,7 +34,7 @@
         "type": "اختیار",
         "name": "اهرم",
         "qty": 3600000,
-        "price": 110288
+        "price": 110285
       },
       {
         "type": "نقره",
@@ -45,14 +45,14 @@
       {
         "type": "درآمدثابت",
         "name": "کیان",
-        "qty": 3270330,
+        "qty": 2602339,
         "price": 119929
       },
       {
         "type": "سهام",
         "name": "پالایش",
         "qty": 410627,
-        "price": 716547
+        "price": 736921
       },
       {
         "type": "نقره",
@@ -136,7 +136,7 @@
         "type": "اختیار",
         "name": "ضخود1322",
         "qty": 37248000,
-        "price": 133,
+        "price": 131,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -152,7 +152,7 @@
         "type": "اختیار",
         "name": "ضخود1320",
         "qty": 43336000,
-        "price": 214,
+        "price": 215,
         "sign": -1,
         "lastError": "Failed to fetch"
       },
@@ -160,7 +160,7 @@
         "type": "اختیار",
         "name": "ضخود1321",
         "qty": 14170000,
-        "price": 175,
+        "price": 167,
         "sign": -1,
         "lastError": "Failed to fetch"
       }
