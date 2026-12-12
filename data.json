@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-12T11:41:06.508Z",
+  "updatedAt": "2026-12-12T11:42:27.375Z",
   "updatedBy": "reza681",
-  "count": 21,
+  "count": 22,
   "closedCount": 4,
   "data": {
     "positions": [
@@ -234,6 +234,17 @@
         "direction": "sell",
         "qty": 64000000,
         "avgPremium": 184,
+        "assigned": true,
+        "investmentDate": "1405/09/21",
+        "strategyName": "خودرو 3"
+      },
+      {
+        "id": "rp_1797075743134_831b0t",
+        "type": "option",
+        "sym": "ضخود1170",
+        "direction": "sell",
+        "qty": 32000000,
+        "avgPremium": 129,
         "assigned": true,
         "investmentDate": "1405/09/21",
         "strategyName": "خودرو 3"
