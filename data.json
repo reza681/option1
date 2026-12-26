@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-26T08:37:25.109Z",
+  "updatedAt": "2026-12-26T08:37:55.244Z",
   "updatedBy": "reza681",
-  "count": 25,
+  "count": 26,
   "closedCount": 4,
   "data": {
     "positions": [
@@ -278,6 +278,17 @@
         "direction": "sell",
         "qty": 80000,
         "avgPremium": 49894,
+        "assigned": true,
+        "investmentDate": "1405/10/05",
+        "strategyName": "اهرم 6"
+      },
+      {
+        "id": "rp_1798274271235_1kooda",
+        "type": "option",
+        "sym": "ضهرم1138",
+        "direction": "sell",
+        "qty": 80000,
+        "avgPremium": 43286,
         "assigned": true,
         "investmentDate": "1405/10/05",
         "strategyName": "اهرم 6"
