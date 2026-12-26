@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-26T08:57:48.726Z",
+  "updatedAt": "2026-12-26T08:58:04.691Z",
   "updatedBy": "reza681",
   "count": 27,
   "data": {
@@ -156,11 +156,10 @@
       },
       {
         "type": "اختیار",
-        "name": "ضخود1138",
+        "name": "ضهرم1138",
         "qty": 80000,
-        "price": 427,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 43999,
+        "sign": -1
       },
       {
         "type": "اختیار",
