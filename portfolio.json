@@ -1,7 +1,7 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-26T08:58:04.691Z",
+  "updatedAt": "2026-12-26T08:58:45.495Z",
   "updatedBy": "reza681",
   "count": 27,
   "data": {
@@ -163,35 +163,31 @@
       },
       {
         "type": "اختیار",
-        "name": "ضخود1139",
+        "name": "ضهرم1139",
         "qty": 80000,
-        "price": 427,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 33613,
+        "sign": -1
       },
       {
         "type": "اختیار",
-        "name": "ضخود1140",
+        "name": "ضهرم1140",
         "qty": 80000,
-        "price": 427,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 30238,
+        "sign": -1
       },
       {
         "type": "اختیار",
-        "name": "ضخود1141",
+        "name": "ضهرم1141",
         "qty": 40000,
-        "price": 427,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 26200,
+        "sign": -1
       },
       {
         "type": "اختیار",
-        "name": "ضخود1142",
+        "name": "ضهرم1142",
         "qty": 40000,
-        "price": 427,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 20800,
+        "sign": -1
       }
     ]
   }
