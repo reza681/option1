@@ -1,9 +1,9 @@
 {
   "app": "option-strategy-panel",
   "cloud": 1,
-  "updatedAt": "2026-12-26T08:37:55.244Z",
+  "updatedAt": "2026-12-26T08:41:38.441Z",
   "updatedBy": "reza681",
-  "count": 26,
+  "count": 30,
   "closedCount": 4,
   "data": {
     "positions": [
@@ -289,6 +289,50 @@
         "direction": "sell",
         "qty": 80000,
         "avgPremium": 43286,
+        "assigned": true,
+        "investmentDate": "1405/10/05",
+        "strategyName": "اهرم 6"
+      },
+      {
+        "id": "rp_1798274320714_2wsy3n",
+        "type": "option",
+        "sym": "ضهرم1139",
+        "direction": "sell",
+        "qty": 80000,
+        "avgPremium": 37334,
+        "assigned": true,
+        "investmentDate": "1405/10/05",
+        "strategyName": "اهرم 6"
+      },
+      {
+        "id": "rp_1798274346362_gukxjw",
+        "type": "option",
+        "sym": "ضهرم1140",
+        "direction": "sell",
+        "qty": 80000,
+        "avgPremium": 32330,
+        "assigned": true,
+        "investmentDate": "1405/10/05",
+        "strategyName": "اهرم 6"
+      },
+      {
+        "id": "rp_1798274372970_x0rvtt",
+        "type": "option",
+        "sym": "ضهرم1141",
+        "direction": "sell",
+        "qty": 40000,
+        "avgPremium": 27043,
+        "assigned": true,
+        "investmentDate": "1405/10/05",
+        "strategyName": "اهرم 6"
+      },
+      {
+        "id": "rp_1798274394514_v4mk6e",
+        "type": "option",
+        "sym": "ضهرم1142",
+        "direction": "sell",
+        "qty": 40000,
+        "avgPremium": 22127,
         "assigned": true,
         "investmentDate": "1405/10/05",
         "strategyName": "اهرم 6"
