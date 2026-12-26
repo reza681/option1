@@ -1,40 +1,40 @@
 {
   "app": "portfolio-pie",
   "cloud": 1,
-  "updatedAt": "2026-12-26T08:46:26.561Z",
+  "updatedAt": "2026-12-26T08:50:30.589Z",
   "updatedBy": "reza681",
-  "count": 21,
+  "count": 27,
   "data": {
     "assets": [
       {
         "type": "طلا",
         "name": "طلا",
         "qty": 136980,
-        "price": 168150
+        "price": 167955
       },
       {
         "type": "نقره",
         "name": "نقران",
         "qty": 6067476,
-        "price": 9999
+        "price": 9944
       },
       {
         "type": "اختیار",
         "name": "خودرو",
         "qty": 160158752,
-        "price": 1174
+        "price": 1163
       },
       {
         "type": "اختیار",
         "name": "اهرم",
         "qty": 4000000,
-        "price": 138698
+        "price": 138710
       },
       {
         "type": "نقره",
         "name": "سیمین",
         "qty": 12300000,
-        "price": 10271
+        "price": 10290
       },
       {
         "type": "درآمدثابت",
@@ -46,21 +46,21 @@
         "type": "نقره",
         "name": "گواهی سپرده پیوسته شمش نقره 999.9",
         "qty": 17028,
-        "price": 3961060,
+        "price": 3970260,
         "rv": 35945
       },
       {
         "type": "طلا",
         "name": "گواهی سپرده پیوسته شمش طلای +995",
         "qty": 571,
-        "price": 32659960,
+        "price": 32630000,
         "rv": 27501
       },
       {
         "type": "کالا",
         "name": "گواهی سپرده پیوسته قیر",
         "qty": 3486,
-        "price": 900000,
+        "price": 910020,
         "rv": 44056
       },
       {
@@ -82,7 +82,7 @@
         "type": "طلا",
         "name": "عیار",
         "qty": 361048,
-        "price": 651889
+        "price": 651840
       },
       {
         "type": "اختیار",
@@ -95,60 +95,105 @@
         "type": "اختیار",
         "name": "ضهرم1040",
         "qty": 1080000,
-        "price": 52624,
+        "price": 52502,
         "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضهرم1041",
         "qty": 600000,
-        "price": 43393,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 43265,
+        "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضهرم1042",
         "qty": 540000,
-        "price": 34771,
+        "price": 34665,
         "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضهرم1043",
         "qty": 120000,
-        "price": 26990,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 26900,
+        "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضخود1171",
         "qty": 16000000,
-        "price": 219,
-        "sign": -1,
-        "lastError": "Failed to fetch"
+        "price": 215,
+        "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضخود1170",
         "qty": 32000000,
-        "price": 278,
+        "price": 270,
         "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضخود1169",
         "qty": 64000000,
-        "price": 343,
+        "price": 333,
         "sign": -1
       },
       {
         "type": "اختیار",
         "name": "ضخود1168",
         "qty": 48000000,
-        "price": 428,
+        "price": 420,
         "sign": -1
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1137",
+        "qty": 80000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1138",
+        "qty": 80000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1139",
+        "qty": 80000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1140",
+        "qty": 80000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1141",
+        "qty": 40000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
+      },
+      {
+        "type": "اختیار",
+        "name": "ضخود1142",
+        "qty": 40000,
+        "price": 427,
+        "sign": -1,
+        "lastError": "Failed to fetch"
       }
     ]
   }
